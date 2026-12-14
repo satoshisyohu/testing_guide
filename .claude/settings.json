@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/guideline_gate.py\"",
+            "timeout": 120,
+            "statusMessage": "ガイドライン文書の出典と推敲記録を確認しています"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+# yomiyasu の検査記録（自動生成。中に専用の .gitignore も作られる）
+.yomiyasu/
+# yomiyasu の最終稿の一時置き場
+work/
+# hook の状態
+.claude/state/
+.claude/settings.local.json
+# Python のキャッシュ
+__pycache__/
+# ヒアリング記録（公開しない）
+hearing/

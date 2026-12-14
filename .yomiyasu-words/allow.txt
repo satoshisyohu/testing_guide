@@ -1,0 +1,20 @@
+単体テスト
+UT
+クラス結合テスト
+結合テスト
+IT
+E2E テスト
+トランスポート層テスト
+Groovy
+JUnit 5
+GoConvey
+Spock
+Mockito
+@MockitoBean
+gomock
+GitLab CI
+同値分割
+行カバレッジ
+分岐カバレッジ
+むくりく
+PR

@@ -1,0 +1,7 @@
+# GitHub Pages（docs/ を公開元にする）の設定
+lang: ja
+defaults:
+  - scope:
+      path: "00-overview.md"
+    values:
+      permalink: /
